@@ -9,6 +9,7 @@ The code and experiment instructions are in the LLGD_GitHub folder.
 
 ## Citations
 If you find this work useful for you, please cite:
+```bibtex
 @article{LLGD,
   author={Hu, Rui and Wu, Zehao and Wang, Tianyu and Xia, Yuanqing},
   journal={IEEE Sensors Journal}, 
